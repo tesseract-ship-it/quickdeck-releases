@@ -3,8 +3,8 @@
     "quickdeck@quickdeck.app": {
       "updates": [
         {
-          "version": "0.1.9",
-          "update_link": "https://raw.githubusercontent.com/tesseract-ship-it/quickdeck-releases/main/quickdeck-0.1.9.xpi"
+          "version": "0.1.10",
+          "update_link": "https://raw.githubusercontent.com/tesseract-ship-it/quickdeck-releases/main/quickdeck-0.1.10.xpi"
         }
       ]
     }
