@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "quickdeck@quickdeck.app": {
+      "updates": [
+        {
+          "version": "0.1.8",
+          "update_link": "https://raw.githubusercontent.com/tesseract-ship-it/quickdeck-releases/main/quickdeck-0.1.8.xpi"
+        }
+      ]
+    }
+  }
+}
